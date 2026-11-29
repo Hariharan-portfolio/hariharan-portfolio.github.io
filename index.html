@@ -37,13 +37,13 @@
     }
     nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .brand { font-size: 1.05rem; font-weight: 850; letter-spacing: .11em; white-space: nowrap; }
-    .brand span { color: var(--teal); }
+    .brand span { color: inherit; }
     .navlinks { display: flex; gap: 22px; flex-wrap: wrap; color: var(--muted); font-size: .88rem; }
     .navlinks a:hover { color: var(--teal); }
     .hero { min-height: 660px; display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 52px; padding-top: 72px; padding-bottom: 76px; }
     .eyebrow { color: var(--teal); font-size: .78rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
     h1 { font-size: clamp(3rem, 7vw, 5.7rem); line-height: .99; letter-spacing: -.055em; margin: 18px 0 14px; }
-    h1 span { color: var(--blue); }
+    h1 span { color: inherit; }
     .role { color: var(--teal); font-size: 1.02rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
     .tagline { color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.3rem); margin: 22px 0 14px; }
     .intro { max-width: 620px; color: #d2dce6; }
@@ -53,29 +53,29 @@
     .btn.secondary { color: var(--white); border-color: var(--line); }
     .photo-side { display: flex; justify-content: center; align-items: center; }
     .photo-halo {
-      width: min(100%, 430px); aspect-ratio: 1;
-      border-radius: 50%; padding: 12px; position: relative;
+      width: min(100%, 390px); height: auto;
+      border-radius: 26px; padding: 9px; position: relative;
       background: linear-gradient(135deg, rgba(85,196,189,.95), rgba(125,167,200,.9), rgba(85,196,189,.55));
-      box-shadow: 0 0 0 7px rgba(85,196,189,.10), 0 0 0 15px rgba(125,167,200,.08),
-                  0 0 42px rgba(85,196,189,.28), 0 24px 70px rgba(0,0,0,.38);
+      box-shadow: 0 0 0 6px rgba(85,196,189,.10), 0 0 0 12px rgba(125,167,200,.08),
+                  0 0 38px rgba(85,196,189,.25), 0 24px 70px rgba(0,0,0,.38);
     }
     .photo-halo::before {
-      content: ""; position: absolute; inset: -22px; border-radius: 50%;
+      content: ""; position: absolute; inset: -18px; border-radius: 34px;
       border: 1px solid rgba(125,167,200,.38); pointer-events: none;
     }
     .photo-halo::after {
-      content: ""; position: absolute; inset: -9px; border-radius: 50%;
+      content: ""; position: absolute; inset: -7px; border-radius: 30px;
       border: 2px solid rgba(255,255,255,.38); pointer-events: none;
     }
     .photo-inner {
-      width: 100%; height: 100%; border-radius: 50%; overflow: hidden;
-      background: #e8edf2; border: 5px solid rgba(11,23,40,.9);
-      display: flex; align-items: center; justify-content: center;
+      width: 100%; height: auto; border-radius: 19px; overflow: hidden;
+      background: #e8edf2; border: 4px solid rgba(11,23,40,.9);
+      display: block;
     }
     .photo-inner img {
-      display: block; width: 100%; height: 100%;
-      object-fit: contain; object-position: center center;
-      border-radius: 50%;
+      display: block; width: 100%; height: auto;
+      object-fit: initial; object-position: center center;
+      border-radius: 14px;
     }
     .photo-note { text-align: center; color: var(--muted); font-size: .78rem; margin-top: 34px; }
     section { padding: 78px 0; border-top: 1px solid var(--line); }
@@ -122,7 +122,7 @@
   <header>
     <div class="wrap">
       <nav aria-label="Main navigation">
-        <a class="brand" href="#home">HARIHARAN <span>G.</span></a>
+        <a class="brand" href="#home">HARIHARAN G</a>
         <div class="navlinks">
           <a href="#journey">Journey</a>
           <a href="#experience">Experience</a>
@@ -139,7 +139,7 @@
       <section class="hero" id="home" style="border-top:0">
         <div>
           <div class="eyebrow">People • Culture • Progress</div>
-          <h1>HARIHARAN <span>G.</span></h1>
+          <h1>HARIHARAN G</h1>
           <div class="role">HR Manager</div>
           <p class="tagline">Beyond HR. Building Human Potential.</p>
           <p class="intro">Focused on creating people-first workplaces through thoughtful HR practices, employee engagement, people operations and a positive workplace culture.</p>
@@ -237,6 +237,6 @@
       </section>
     </div>
   </main>
-  <footer>© <span id="year">2026</span> HARIHARAN G. · HR MANAGER</footer>
+  <footer>© <span id="year">2026</span> HARIHARAN G · HR MANAGER</footer>
 </body>
 </html>
